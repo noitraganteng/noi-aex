@@ -1,0 +1,10 @@
+# Build output: rebuild with build.bat
+build/
+# Installer and zip: rebuild with package.ps1, publish them as GitHub Release assets
+dist/
+
+# Editor and OS clutter
+.vs/
+*.user
+Thumbs.db
+desktop.ini
